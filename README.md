@@ -81,17 +81,6 @@ ai-sehat/
 └── README.md
 
 
----
-
-## 👥 Team Members & Contributions
-
-| Name | Contribution |
-|-----|--------------|
-| **Arslan Ahmed** | HTML structure, chatbot logic, patient intake flow |
-| **Hamza Butt** | CSS styling, responsive layout, dark mode, animations |
-| **Shafique Ahmed** | JavaScript logic, event handling, UI interactions |
-
----
 
 ## ⚙️ Installation & Usage
 
